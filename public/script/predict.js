@@ -12,7 +12,6 @@ ctx.lineCap = "round";
 ctx.lineJoin = "round";
 
 let isDrawing = false;
-let check = false;
 
 const draw = (event) => {
     if (!isDrawing) return;
@@ -30,14 +29,13 @@ const draw = (event) => {
     const y = (clientY - rect.top) * scaleY;
 
     ctx.lineTo(x, y);
-    ctx.stroke();
+    ctx.stroke()
     ctx.beginPath();
     ctx.moveTo(x, y);
 }
 
 canvas.addEventListener('mousedown', () => {
     isDrawing = true;
-    check = true;
 });
 canvas.addEventListener('mouseup', async () => {
        isDrawing = false;
@@ -49,7 +47,6 @@ canvas.addEventListener('mousemove', draw);
 //Touch
 canvas.addEventListener('touchstart', () => {
     isDrawing = true;
-    check = true
     const rect = canvas.getBoundingClientRect();
     const clientX = e.touches[0].clientX;
     const clientY = e.touches[0].clientY;
@@ -62,7 +59,7 @@ canvas.addEventListener('touchstart', () => {
 });
 canvas.addEventListener('touchend', async () => {
        isDrawing = false;
-            ctx.beginPath();
+       ctx.beginPath();
 });
 
 canvas.addEventListener('touchmove', draw);
