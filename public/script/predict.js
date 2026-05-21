@@ -40,13 +40,8 @@ canvas.addEventListener('mousedown', () => {
     check = true;
 });
 canvas.addEventListener('mouseup', async () => {
-    check = false;
-    setTimeout(() => {
-        if(check) {
-            isDrawing = false;
+       isDrawing = false;
             ctx.beginPath();
-        }
-    }, 1500);
 });
 
 canvas.addEventListener('mousemove', draw);
@@ -66,13 +61,8 @@ canvas.addEventListener('touchstart', () => {
     );
 });
 canvas.addEventListener('touchend', async () => {
-    check = false;
-    setTimeout(() => {
-        if(check) {
-            isDrawing = false;
+       isDrawing = false;
             ctx.beginPath();
-        }
-    }, 1500);
 });
 
 canvas.addEventListener('touchmove', draw);
