@@ -11,7 +11,7 @@ import kagglehub
 from os.path import exists
 
 BATCH_SIZE = 256
-EPOCHS = 30
+EPOCHS = 70
 LEARNING_RATE = 0.001
 MODEL_PATH = "model/modellino.pth"
 CLASS_MAP_PATH = "model/class_map.json"
